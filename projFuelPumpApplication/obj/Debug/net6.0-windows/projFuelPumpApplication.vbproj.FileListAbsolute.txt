@@ -1,0 +1,122 @@
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.vbproj.AssemblyReference.cache
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmAdminLogin.resources
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmAdminMenu.resources
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmChangePrices.resources
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmCheckOut.resources
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmMainApplication.resources
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmMainMenu.resources
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmPrintReports.resources
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmSplash.resources
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.Resources.resources
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.vbproj.GenerateResource.cache
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.AssemblyInfoInputs.cache
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.AssemblyInfo.vb
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.vbproj.CoreCompileInputs.cache
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.exe
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.deps.json
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.runtimeconfig.json
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.dll
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.pdb
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.dll
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\refint\projFuelPumpApplication.dll
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.pdb
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.genruntimeconfig.cache
+C:\Users\50050809\source\repos\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\ref\projFuelPumpApplication.dll
+E:\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.exe
+E:\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.deps.json
+E:\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.runtimeconfig.json
+E:\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.dll
+E:\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.pdb
+E:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.vbproj.AssemblyReference.cache
+E:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmAdminLogin.resources
+E:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmAdminMenu.resources
+E:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmChangePrices.resources
+E:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmCheckOut.resources
+E:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmMainApplication.resources
+E:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmMainMenu.resources
+E:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmPrintReports.resources
+E:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmSplash.resources
+E:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.Resources.resources
+E:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.vbproj.GenerateResource.cache
+E:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.GeneratedMSBuildEditorConfig.editorconfig
+E:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.AssemblyInfoInputs.cache
+E:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.AssemblyInfo.vb
+E:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.vbproj.CoreCompileInputs.cache
+E:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.dll
+E:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\refint\projFuelPumpApplication.dll
+E:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.pdb
+E:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.genruntimeconfig.cache
+E:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\ref\projFuelPumpApplication.dll
+F:\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.exe
+F:\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.deps.json
+F:\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.runtimeconfig.json
+F:\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.dll
+F:\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.pdb
+F:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmAdminLogin.resources
+F:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmAdminMenu.resources
+F:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmChangePrices.resources
+F:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmCheckOut.resources
+F:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmMainApplication.resources
+F:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmMainMenu.resources
+F:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmPrintReports.resources
+F:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmSplash.resources
+F:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.Resources.resources
+F:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.vbproj.GenerateResource.cache
+F:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.GeneratedMSBuildEditorConfig.editorconfig
+F:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.AssemblyInfoInputs.cache
+F:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.AssemblyInfo.vb
+F:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.vbproj.CoreCompileInputs.cache
+F:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.dll
+F:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\refint\projFuelPumpApplication.dll
+F:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.pdb
+F:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.genruntimeconfig.cache
+F:\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\ref\projFuelPumpApplication.dll
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.exe
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.deps.json
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.runtimeconfig.json
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.dll
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.pdb
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmAdminLogin.resources
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmAdminMenu.resources
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmChangePrices.resources
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmCheckOut.resources
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmMainApplication.resources
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmMainMenu.resources
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmPrintReports.resources
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmSplash.resources
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.Resources.resources
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.vbproj.GenerateResource.cache
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.AssemblyInfoInputs.cache
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.AssemblyInfo.vb
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.vbproj.CoreCompileInputs.cache
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.dll
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\refint\projFuelPumpApplication.dll
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.pdb
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.genruntimeconfig.cache
+C:\Users\bootl\Desktop\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\ref\projFuelPumpApplication.dll
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.exe
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.deps.json
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.runtimeconfig.json
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.dll
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\bin\Debug\net6.0-windows\projFuelPumpApplication.pdb
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmAdminLogin.resources
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmAdminMenu.resources
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmChangePrices.resources
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmCheckOut.resources
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmMainApplication.resources
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmMainMenu.resources
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmPrintReports.resources
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.frmSplash.resources
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.Resources.resources
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.vbproj.GenerateResource.cache
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.GeneratedMSBuildEditorConfig.editorconfig
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.AssemblyInfoInputs.cache
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.AssemblyInfo.vb
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.vbproj.CoreCompileInputs.cache
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.dll
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\refint\projFuelPumpApplication.dll
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.pdb
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\projFuelPumpApplication.genruntimeconfig.cache
+E:\Cambridge Technical Extended Diploma in IT\Software\Software Engineering Project\Project Created\projFuelPumpApplication\projFuelPumpApplication\obj\Debug\net6.0-windows\ref\projFuelPumpApplication.dll

@@ -1,0 +1,273 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|e:\\cambridge technical extended diploma in it\\software\\software engineering project\\project created\\projfuelpumpapplication\\projfuelpumpapplication\\frmchangeprices.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|solutionrelative:projfuelpumpapplication\\frmchangeprices.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|e:\\cambridge technical extended diploma in it\\software\\software engineering project\\project created\\projfuelpumpapplication\\projfuelpumpapplication\\frmmainapplication.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|solutionrelative:projfuelpumpapplication\\frmmainapplication.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|e:\\cambridge technical extended diploma in it\\software\\software engineering project\\project created\\projfuelpumpapplication\\projfuelpumpapplication\\frmmainapplication.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|solutionrelative:projfuelpumpapplication\\frmmainapplication.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|e:\\cambridge technical extended diploma in it\\software\\software engineering project\\project created\\projfuelpumpapplication\\projfuelpumpapplication\\frmchangeprices.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|solutionrelative:projfuelpumpapplication\\frmchangeprices.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|e:\\cambridge technical extended diploma in it\\software\\software engineering project\\project created\\projfuelpumpapplication\\projfuelpumpapplication\\frmmainmenu.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|solutionrelative:projfuelpumpapplication\\frmmainmenu.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|e:\\cambridge technical extended diploma in it\\software\\software engineering project\\project created\\projfuelpumpapplication\\projfuelpumpapplication\\globals.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|solutionrelative:projfuelpumpapplication\\globals.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|e:\\cambridge technical extended diploma in it\\software\\software engineering project\\project created\\projfuelpumpapplication\\projfuelpumpapplication\\frmsplash.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|solutionrelative:projfuelpumpapplication\\frmsplash.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|e:\\cambridge technical extended diploma in it\\software\\software engineering project\\project created\\projfuelpumpapplication\\projfuelpumpapplication\\frmsplash.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|solutionrelative:projfuelpumpapplication\\frmsplash.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|e:\\cambridge technical extended diploma in it\\software\\software engineering project\\project created\\projfuelpumpapplication\\projfuelpumpapplication\\frmmainmenu.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|solutionrelative:projfuelpumpapplication\\frmmainmenu.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|e:\\cambridge technical extended diploma in it\\software\\software engineering project\\project created\\projfuelpumpapplication\\projfuelpumpapplication\\frmadminlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|solutionrelative:projfuelpumpapplication\\frmadminlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|e:\\cambridge technical extended diploma in it\\software\\software engineering project\\project created\\projfuelpumpapplication\\projfuelpumpapplication\\frmadminmenu.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|solutionrelative:projfuelpumpapplication\\frmadminmenu.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|e:\\cambridge technical extended diploma in it\\software\\software engineering project\\project created\\projfuelpumpapplication\\projfuelpumpapplication\\frmadminmenu.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|solutionrelative:projfuelpumpapplication\\frmadminmenu.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|e:\\cambridge technical extended diploma in it\\software\\software engineering project\\project created\\projfuelpumpapplication\\projfuelpumpapplication\\frmadminlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|solutionrelative:projfuelpumpapplication\\frmadminlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|e:\\cambridge technical extended diploma in it\\software\\software engineering project\\project created\\projfuelpumpapplication\\projfuelpumpapplication\\frmcheckout.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|solutionrelative:projfuelpumpapplication\\frmcheckout.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|e:\\cambridge technical extended diploma in it\\software\\software engineering project\\project created\\projfuelpumpapplication\\projfuelpumpapplication\\frmprintreports.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|solutionrelative:projfuelpumpapplication\\frmprintreports.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|e:\\cambridge technical extended diploma in it\\software\\software engineering project\\project created\\projfuelpumpapplication\\projfuelpumpapplication\\frmcheckout.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{9F72FFB3-1C01-4968-90D4-95FED947AE39}|projFuelPumpApplication\\projFuelPumpApplication.vbproj|solutionrelative:projfuelpumpapplication\\frmcheckout.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmMainMenu.vb",
+              "DocumentMoniker": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmMainMenu.vb",
+              "RelativeDocumentMoniker": "projFuelPumpApplication\\frmMainMenu.vb",
+              "ToolTip": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmMainMenu.vb",
+              "RelativeToolTip": "projFuelPumpApplication\\frmMainMenu.vb",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-24T08:15:25.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmMainApplication.vb",
+              "DocumentMoniker": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmMainApplication.vb",
+              "RelativeDocumentMoniker": "projFuelPumpApplication\\frmMainApplication.vb",
+              "ToolTip": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmMainApplication.vb",
+              "RelativeToolTip": "projFuelPumpApplication\\frmMainApplication.vb",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-24T08:15:25.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmMainApplication.vb",
+              "DocumentMoniker": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmMainApplication.vb",
+              "RelativeDocumentMoniker": "projFuelPumpApplication\\frmMainApplication.vb",
+              "ToolTip": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmMainApplication.vb",
+              "RelativeToolTip": "projFuelPumpApplication\\frmMainApplication.vb",
+              "ViewState": "AQIAADoAAAAAAAAAAAAcwE0AAABvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-24T08:15:25.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmChangePrices.vb [Design]",
+              "DocumentMoniker": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmChangePrices.vb",
+              "RelativeDocumentMoniker": "projFuelPumpApplication\\frmChangePrices.vb",
+              "ToolTip": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmChangePrices.vb [Design]",
+              "RelativeToolTip": "projFuelPumpApplication\\frmChangePrices.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-24T08:15:25.46Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmChangePrices.vb",
+              "DocumentMoniker": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmChangePrices.vb",
+              "RelativeDocumentMoniker": "projFuelPumpApplication\\frmChangePrices.vb",
+              "ToolTip": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmChangePrices.vb",
+              "RelativeToolTip": "projFuelPumpApplication\\frmChangePrices.vb",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwBAAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-24T08:15:25.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Globals.vb",
+              "DocumentMoniker": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\Globals.vb",
+              "RelativeDocumentMoniker": "projFuelPumpApplication\\Globals.vb",
+              "ToolTip": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\Globals.vb",
+              "RelativeToolTip": "projFuelPumpApplication\\Globals.vb",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAiwAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-24T08:15:25.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmSplash.vb",
+              "DocumentMoniker": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmSplash.vb",
+              "RelativeDocumentMoniker": "projFuelPumpApplication\\frmSplash.vb",
+              "ToolTip": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmSplash.vb",
+              "RelativeToolTip": "projFuelPumpApplication\\frmSplash.vb",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-24T08:15:25.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmSplash.vb",
+              "DocumentMoniker": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmSplash.vb",
+              "RelativeDocumentMoniker": "projFuelPumpApplication\\frmSplash.vb",
+              "ToolTip": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmSplash.vb",
+              "RelativeToolTip": "projFuelPumpApplication\\frmSplash.vb",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-24T08:15:25.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmAdminLogin.vb",
+              "DocumentMoniker": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmAdminLogin.vb",
+              "RelativeDocumentMoniker": "projFuelPumpApplication\\frmAdminLogin.vb",
+              "ToolTip": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmAdminLogin.vb",
+              "RelativeToolTip": "projFuelPumpApplication\\frmAdminLogin.vb",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-24T08:15:25.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmMainMenu.vb",
+              "DocumentMoniker": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmMainMenu.vb",
+              "RelativeDocumentMoniker": "projFuelPumpApplication\\frmMainMenu.vb",
+              "ToolTip": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmMainMenu.vb",
+              "RelativeToolTip": "projFuelPumpApplication\\frmMainMenu.vb",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-24T08:15:25.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmAdminMenu.vb",
+              "DocumentMoniker": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmAdminMenu.vb",
+              "RelativeDocumentMoniker": "projFuelPumpApplication\\frmAdminMenu.vb",
+              "ToolTip": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmAdminMenu.vb",
+              "RelativeToolTip": "projFuelPumpApplication\\frmAdminMenu.vb",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-24T08:15:25.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmAdminMenu.vb",
+              "DocumentMoniker": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmAdminMenu.vb",
+              "RelativeDocumentMoniker": "projFuelPumpApplication\\frmAdminMenu.vb",
+              "ToolTip": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmAdminMenu.vb",
+              "RelativeToolTip": "projFuelPumpApplication\\frmAdminMenu.vb",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-24T08:15:25.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmAdminLogin.vb",
+              "DocumentMoniker": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmAdminLogin.vb",
+              "RelativeDocumentMoniker": "projFuelPumpApplication\\frmAdminLogin.vb",
+              "ToolTip": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmAdminLogin.vb",
+              "RelativeToolTip": "projFuelPumpApplication\\frmAdminLogin.vb",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAgwCAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-24T08:15:25.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmPrintReports.vb",
+              "DocumentMoniker": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmPrintReports.vb",
+              "RelativeDocumentMoniker": "projFuelPumpApplication\\frmPrintReports.vb",
+              "ToolTip": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmPrintReports.vb",
+              "RelativeToolTip": "projFuelPumpApplication\\frmPrintReports.vb",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-24T08:15:25.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmCheckOut.vb",
+              "DocumentMoniker": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmCheckOut.vb",
+              "RelativeDocumentMoniker": "projFuelPumpApplication\\frmCheckOut.vb",
+              "ToolTip": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmCheckOut.vb",
+              "RelativeToolTip": "projFuelPumpApplication\\frmCheckOut.vb",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-24T08:15:25.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmCheckOut.vb",
+              "DocumentMoniker": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmCheckOut.vb",
+              "RelativeDocumentMoniker": "projFuelPumpApplication\\frmCheckOut.vb",
+              "ToolTip": "E:\\Cambridge Technical Extended Diploma in IT\\Software\\Software Engineering Project\\Project Created\\projFuelPumpApplication\\projFuelPumpApplication\\frmCheckOut.vb",
+              "RelativeToolTip": "projFuelPumpApplication\\frmCheckOut.vb",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-09-24T08:15:25.466Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
